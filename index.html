@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>舒心儀｜躺著，讓循環動起來・台灣首創氣動按摩循環儀</title>
+<meta name="description" content="舒心儀氣動按摩循環儀：小腿、大腿、臀部三段律動，躺著享受60分鐘被動運動。體驗、租賃、買斷與百工百業合作，全省服務。">
+<meta property="og:title" content="舒心儀｜躺著，讓循環動起來">
+<meta property="og:description" content="不用跑、不用跳，躺下來，給身體一個重新流動的機會。">
+<meta property="og:image" content="https://event.bymyway.com/curated/shuxinyi/images/IMG-001.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans TC",sans-serif;font-size:22px;line-height:1.75;color:#173a3a;background:#fffaf2;word-break:keep-all;line-break:strict;overflow-wrap:break-word;overflow-x:clip}
+.nw{white-space:nowrap}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+section[id]{scroll-margin-top:92px}
+.wrap{width:min(1240px,92vw);margin:auto}
+#progress{position:fixed;top:0;left:0;height:5px;width:0;background:linear-gradient(90deg,#0e7c86,#d8a94e,#ff7a59);z-index:99}
+header{position:fixed;inset:0 0 auto;z-index:90;background:rgba(255,250,242,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(14,124,134,.14);transition:.35s}
+header.shrink{box-shadow:0 12px 35px rgba(23,58,58,.14)}
+.nav{display:flex;align-items:center;gap:26px;min-height:78px}
+.brand{font-family:"Noto Serif TC",serif;font-size:34px;font-weight:900;text-decoration:none;color:#0b5f68;letter-spacing:.08em}
+.brand i{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#0e7c86,#39b5a8);color:#fff;font-style:normal;font-size:22px;margin-right:10px;animation:spinSlow 10s linear infinite}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+.menu{display:flex;gap:22px;margin-left:auto}
+.menu a{text-decoration:none;font-size:20px;font-weight:700;position:relative;padding:6px 2px}
+.menu a:after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:#d8a94e;transition:.3s}
+.menu a:hover:after{width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;padding:15px 30px;font-size:21px;font-weight:900;text-decoration:none;cursor:pointer;position:relative;overflow:hidden;transition:.3s}
+.btn.primary{background:linear-gradient(135deg,#0e7c86,#14a085);color:#fff;box-shadow:0 16px 35px rgba(14,124,134,.32)}
+.btn.gold{background:linear-gradient(135deg,#d8a94e,#f2c66d);color:#3d2b08;box-shadow:0 16px 35px rgba(216,169,78,.35)}
+.btn.ghost{background:rgba(255,255,255,.82);color:#0b5f68;border:2px solid #0e7c86}
+.btn:hover{transform:translateY(-3px)}
+.btn:after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:.6s}
+.btn:hover:after{left:130%}
+.breath{animation:breath 2.4s ease-in-out infinite}
+@keyframes breath{0%,100%{box-shadow:0 0 0 0 rgba(216,169,78,.45)}50%{box-shadow:0 0 0 16px rgba(216,169,78,0)}}
+#burger{display:none;margin-left:auto;width:54px;height:54px;border:2px solid #0e7c86;border-radius:16px;background:#fff;cursor:pointer}
+#burger span{display:block;height:4px;background:#0b5f68;margin:7px 10px;border-radius:9px;transition:.3s}
+.hero{position:relative;padding:150px 0 90px;overflow:hidden;background:radial-gradient(circle at 85% 15%,rgba(216,169,78,.32),transparent 34%),radial-gradient(circle at 8% 80%,rgba(57,181,168,.25),transparent 36%),linear-gradient(135deg,#fffaf2,#e8f6f3 55%,#fff3dc)}
+#particles{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.5;animation:floaty 7s ease-in-out infinite}
+@keyframes floaty{50%{transform:translateY(-24px)}}
+.heroGrid{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:54px;align-items:center}
+.eyebrow{display:inline-flex;gap:10px;align-items:center;background:#fff;border:1px solid #bfe3dd;color:#0b5f68;border-radius:999px;padding:8px 18px;font-size:20px;font-weight:900;box-shadow:0 10px 25px rgba(23,58,58,.08)}
+h1,h2,h3{font-family:"Noto Serif TC",serif;line-height:1.28;margin:0}
+h1{font-size:clamp(52px,7vw,92px);letter-spacing:.02em;color:#123f45;margin:24px 0 18px}
+.grad{background:linear-gradient(90deg,#0e7c86,#14a085,#d8a94e,#ff7a59,#0e7c86);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradMove 6s linear infinite}
+@keyframes gradMove{to{background-position:220% 0}}
+.lead{font-size:26px;color:#355b5b;max-width:680px}
+.rotator{color:#b7791f;font-weight:900}
+.heroBtns{display:flex;flex-wrap:wrap;gap:16px;margin:32px 0 26px}
+.trust{display:flex;flex-wrap:wrap;gap:12px}
+.trust span{background:rgba(255,255,255,.8);border-radius:999px;padding:8px 16px;font-size:20px;font-weight:700}
+.heroImg{position:relative}
+.heroImg>img{width:100%;aspect-ratio:4/3.35;object-fit:cover;border-radius:42px;box-shadow:0 35px 80px rgba(23,58,58,.28)}
+.heroImg:before{content:"";position:absolute;inset:-18px;border:2px solid rgba(216,169,78,.55);border-radius:52px;transform:rotate(-1.5deg);pointer-events:none}
+.badge{position:absolute;left:-24px;bottom:34px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-radius:24px;padding:18px 22px;box-shadow:0 22px 45px rgba(23,58,58,.2);animation:floaty 5s ease-in-out infinite}
+.badge b{font-size:34px;color:#0b5f68}
+.pulseDot{display:inline-block;width:14px;height:14px;border-radius:50%;background:#ff7a59;margin-right:8px;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{transform:scale(1.55);opacity:.45}}
+.ecg{margin-top:38px;background:rgba(255,255,255,.72);border-radius:24px;padding:10px 18px}
+.ecg path{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 4s ease-in-out infinite}
+@keyframes draw{55%{stroke-dashoffset:0}100%{stroke-dashoffset:-1200}}
+.marquee{overflow:hidden;background:#0b5f68;color:#fff;padding:16px 0;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marqueeTrack{display:flex;gap:48px;width:max-content;animation:marq 26s linear infinite;font-weight:900;font-size:22px;white-space:nowrap}
+.marquee:hover .marqueeTrack{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-50%)}}
+section{padding:104px 0;position:relative}
+.secHead{max-width:860px;margin:0 auto 54px;text-align:center}
+.secHead .tag{color:#b7791f;font-weight:900;letter-spacing:.18em;font-size:20px}
+h2{font-size:clamp(40px,5vw,64px);color:#123f45;margin:12px 0 16px}
+.secHead p{color:#4a6b6b}
+.underline{width:110px;height:6px;border-radius:9px;background:linear-gradient(90deg,#0e7c86,#d8a94e);margin:22px auto 0;transform-origin:left}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .85s ease,transform .85s ease}
+.reveal.in{opacity:1;transform:none}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:-42px;position:relative;z-index:3}
+.stat{background:#fff;border-radius:28px;padding:30px 22px;text-align:center;box-shadow:0 24px 55px rgba(23,58,58,.13);border-top:6px solid #14a085}
+.stat b{display:block;font-size:54px;line-height:1.1;color:#0b5f68;font-family:"Noto Serif TC",serif}
+.stat span{font-weight:700;color:#557373}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.card{background:#fff;border-radius:32px;padding:34px;box-shadow:0 22px 50px rgba(23,58,58,.1);border:1px solid #e7efec;position:relative;overflow:hidden;transition:.35s}
+.card:hover{transform:translateY(-8px);box-shadow:0 32px 65px rgba(23,58,58,.16)}
+.card:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(57,181,168,.16),transparent 42%);opacity:0;transition:.3s;pointer-events:none}
+.card:hover:before{opacity:1}
+.icon{width:72px;height:72px;border-radius:22px;display:grid;place-items:center;font-size:36px;background:linear-gradient(135deg,#e0f4f0,#fff0d2);margin-bottom:20px}
+.card h3{font-size:31px;color:#123f45;margin-bottom:10px}
+.card p{color:#4a6b6b;margin:0}
+.dark{background:linear-gradient(145deg,#073b42,#0b5f68 55%,#0e7c86);color:#fff;overflow:hidden}
+.dark h2,.dark .card h3{color:#fff}
+.dark .secHead p{color:#d7efec}
+.dark .card{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.18);backdrop-filter:blur(12px)}
+.dark .card p{color:#e3f3f1}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+.step{background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.16);border-radius:30px;padding:30px;cursor:pointer;transition:.35s;text-align:left;color:#fff;font:inherit}
+.step.active{background:#fff;color:#173a3a;transform:translateY(-8px);box-shadow:0 28px 55px rgba(0,0,0,.24)}
+.step .num{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#d8a94e;color:#3d2b08;font-weight:900;font-size:28px;margin-bottom:16px}
+.step h3{font-size:30px;margin-bottom:8px}
+.step p{margin:0;font-size:21px}
+.progressLine{height:8px;background:rgba(255,255,255,.2);border-radius:9px;overflow:hidden;margin-top:26px}
+.progressLine i{display:block;height:100%;width:33%;background:linear-gradient(90deg,#f2c66d,#ff7a59);transition:.6s}
+.photo{border-radius:38px;overflow:hidden;box-shadow:0 30px 70px rgba(23,58,58,.22);position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.photo:hover img{transform:scale(1.06)}
+.photo figcaption{position:absolute;left:18px;right:18px;bottom:18px;background:rgba(7,59,66,.78);color:#fff;border-radius:20px;padding:14px 20px;font-weight:700;backdrop-filter:blur(8px)}
+.identity{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:34px}
+.chip{border:2px solid #bfe3dd;background:#fff;color:#0b5f68;border-radius:999px;padding:13px 24px;font:inherit;font-size:21px;font-weight:900;cursor:pointer;transition:.3s}
+.chip.active{background:#0e7c86;color:#fff;transform:translateY(-3px);box-shadow:0 16px 32px rgba(14,124,134,.3)}
+.identityCard{max-width:920px;margin:auto;text-align:center}
+.identityCard h3{font-size:38px}
+.timeline{position:relative;max-width:920px;margin:auto}
+.timeline:before{content:"";position:absolute;left:34px;top:0;bottom:0;width:5px;background:linear-gradient(#14a085,#d8a94e,#ff7a59);border-radius:9px;transform-origin:top}
+.tItem{display:grid;grid-template-columns:74px 1fr;gap:24px;margin:30px 0;align-items:start}
+.tDot{width:74px;height:74px;border-radius:50%;background:#fff;border:5px solid #14a085;display:grid;place-items:center;font-size:30px;z-index:1;box-shadow:0 16px 35px rgba(23,58,58,.16)}
+.tItem .card{padding:28px 32px}
+.filters{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:34px}
+.mediaCard{padding:0}
+.mediaCard img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.mediaBody{padding:28px 30px 32px}
+.meta{color:#b7791f;font-weight:900;font-size:20px}
+.linkBtn{display:inline-block;margin-top:16px;color:#0b5f68;font-weight:900;text-decoration:none;border-bottom:3px solid #d8a94e}
+.videoFacade{position:relative;border-radius:34px;overflow:hidden;cursor:pointer;box-shadow:0 30px 70px rgba(23,58,58,.24);background:#073b42}
+.videoFacade img{width:100%;aspect-ratio:16/9;object-fit:cover;opacity:.88}
+.play{position:absolute;inset:0;display:grid;place-items:center;color:#fff;text-align:center}
+.play b{width:96px;height:96px;border-radius:50%;background:rgba(255,122,89,.95);display:grid;place-items:center;font-size:42px;box-shadow:0 0 0 0 rgba(255,122,89,.5);animation:breath 2.2s infinite}
+.videoFacade iframe{width:100%;aspect-ratio:16/9;border:0;display:block}
+.carousel{max-width:980px;margin:auto;text-align:center}
+.quote{font-family:"Noto Serif TC",serif;font-size:clamp(30px,4vw,46px);line-height:1.55;color:#123f45;min-height:210px;display:grid;place-items:center}
+.dots{display:flex;gap:10px;justify-content:center;margin-top:22px}
+.dots button{width:18px;height:18px;border-radius:50%;border:0;background:#c8dedb;cursor:pointer;transition:.3s}
+.dots button.active{width:46px;border-radius:99px;background:#d8a94e}
+.calc{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:stretch}
+label{font-weight:900;color:#123f45;display:block;margin:24px 0 8px}
+input[type=range]{width:100%;accent-color:#0e7c86;height:34px}
+select,input[type=text],input[type=tel],textarea{width:100%;border:2px solid #cfe4e0;border-radius:18px;padding:15px 18px;font:inherit;font-size:21px;background:#fff;color:#173a3a}
+.result{background:linear-gradient(145deg,#073b42,#0e7c86);color:#fff;border-radius:34px;padding:38px;display:flex;flex-direction:column;justify-content:center}
+.result b{font-size:clamp(44px,6vw,72px);line-height:1.15;color:#f2c66d;font-family:"Noto Serif TC",serif}
+.tabs{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.tabPanel{display:none}
+.tabPanel.active{display:block;animation:fadeUp .55s ease}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}}
+.priceGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+.price{font-size:48px;font-weight:900;color:#0b5f68;font-family:"Noto Serif TC",serif}
+.pop{border:3px solid #d8a94e;transform:scale(1.03)}
+.pop:before{opacity:1}
+.ribbon{position:absolute;top:20px;right:-42px;transform:rotate(35deg);background:#ff7a59;color:#fff;padding:7px 52px;font-weight:900;font-size:20px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.gallery figure{margin:0;border-radius:26px;overflow:hidden;cursor:zoom-in;box-shadow:0 18px 40px rgba(23,58,58,.16)}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:.6s}
+.gallery figure:hover img{transform:scale(1.09)}
+.faq{max-width:920px;margin:auto}
+details{background:#fff;border:1px solid #e1ece9;border-radius:24px;padding:24px 28px;margin:16px 0;box-shadow:0 14px 35px rgba(23,58,58,.07)}
+summary{font-weight:900;font-size:25px;color:#123f45;cursor:pointer}
+details p{color:#4a6b6b}
+.formGrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.full{grid-column:1/-1}
+.note{font-size:20px;color:#557373}
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,120px);background:#073b42;color:#fff;border-radius:999px;padding:15px 28px;font-weight:900;z-index:120;transition:.45s;box-shadow:0 22px 45px rgba(0,0,0,.25)}
+#toast.show{transform:translate(-50%,0)}
+#toTop{position:fixed;right:24px;bottom:24px;width:62px;height:62px;border-radius:50%;border:0;background:#d8a94e;color:#3d2b08;font-size:30px;font-weight:900;cursor:pointer;opacity:0;pointer-events:none;transition:.35s;z-index:95;box-shadow:0 18px 38px rgba(216,169,78,.4)}
+#toTop.show{opacity:1;pointer-events:auto}
+#dotsNav{position:fixed;right:22px;top:50%;transform:translateY(-50%);display:grid;gap:14px;z-index:80}
+#dotsNav a{width:14px;height:14px;border-radius:50%;background:rgba(14,124,134,.32);transition:.3s}
+#dotsNav a.active{height:42px;border-radius:99px;background:#d8a94e}
+#lightbox{position:fixed;inset:0;background:rgba(4,35,40,.92);display:none;place-items:center;z-index:130;padding:28px}
+#lightbox.open{display:grid}
+#lightbox img{max-width:min(1100px,94vw);max-height:86vh;border-radius:26px}
+#lightbox button{position:absolute;top:24px;right:24px;width:58px;height:58px;border-radius:50%;border:0;font-size:30px;cursor:pointer}
+.wave{display:block;width:100%;height:90px;margin-bottom:-1px}
+footer{background:#052f35;color:#d7efec;padding:70px 0 44px;text-align:center;font-size:20px}
+footer a{color:#f2c66d}
+.daily{max-width:900px;margin:0 auto 44px;background:linear-gradient(135deg,#fff3dc,#e8f6f3);border-radius:30px;padding:30px;text-align:center;font-family:"Noto Serif TC",serif;font-size:30px;color:#123f45}
+@media(max-width:980px){
+ .heroGrid,.grid2,.calc{grid-template-columns:1fr}
+ .stats,.grid3,.steps,.priceGrid{grid-template-columns:1fr 1fr}
+ .gallery{grid-template-columns:1fr 1fr}
+ #dotsNav{display:none}
+}
+@media(max-width:860px){
+ .menu{position:absolute;top:78px;left:4vw;right:4vw;background:#fff;border-radius:24px;padding:22px;display:none;flex-direction:column;box-shadow:0 28px 60px rgba(23,58,58,.2)}
+ .menu.open{display:flex}
+ #burger{display:block}
+ .nav .btn{display:none}
+}
+@media(max-width:560px){
+ body{font-size:20px;word-break:normal;overflow-wrap:anywhere}
+ .hero{padding-top:122px}
+ h1{font-size:52px}
+ .lead{font-size:23px}
+ .stats,.grid3,.steps,.priceGrid,.formGrid{grid-template-columns:1fr}
+ .badge{left:14px;bottom:14px}
+ section{padding:76px 0}
+ .gallery{grid-template-columns:1fr}
+ .brand{font-size:30px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header id="header">
+ <div class="wrap nav">
+  <a class="brand" id="brandTop" href="#"><i>心</i>舒心儀</a>
+  <button id="burger" aria-label="開啟選單"><span></span><span></span><span></span></button>
+  <nav class="menu" id="menu">
+   <a href="#why">為什麼想來</a><a href="#how">三段律動</a><a href="#witness">見證媒體</a><a href="#business">百工百業</a><a href="#plans">合作方式</a><a href="#faq">常見問題</a>
+  </nav>
+  <a class="btn gold" href="#contact">預約體驗</a>
+ </div>
+</header>
+<nav id="dotsNav" aria-label="段落導覽">
+ <a href="#top" data-dot="top" aria-label="開場"></a><a href="#why" data-dot="why" aria-label="為什麼"></a><a href="#how" data-dot="how" aria-label="原理"></a><a href="#witness" data-dot="witness" aria-label="見證"></a><a href="#business" data-dot="business" aria-label="合作"></a><a href="#contact" data-dot="contact" aria-label="聯絡"></a>
+</nav>
+
+<main id="top">
+<section class="hero" style="padding-bottom:120px">
+ <canvas id="particles"></canvas>
+ <div class="orb" style="width:120px;height:120px;background:#f2c66d;right:6%;top:16%"></div>
+ <div class="orb" style="width:70px;height:70px;background:#39b5a8;left:4%;bottom:14%;animation-delay:1.4s"></div>
+ <div class="wrap heroGrid">
+  <div>
+   <span class="eyebrow"><span class="pulseDot"></span>台灣首創・氣動按摩循環儀</span>
+   <h1>躺著，<br>讓<span class="grad">循環</span><br>動起來。</h1>
+   <p class="lead">不用跑、不用跳，也不用跟時間搶運動。躺下來 60 分鐘，讓小腿、大腿、臀部依序律動，給<span class="rotator" id="rotator">久坐的你</span>一個重新流動的機會。</p>
+   <div class="heroBtns">
+    <a class="btn primary breath" href="#contact">我想親自體驗 →</a>
+    <a class="btn ghost" href="#business">百工百業合作</a>
+   </div>
+   <div class="trust"><span>✓ 非侵入式</span><span>✓ 躺著就能做</span><span>✓ 全省服務</span><span>✓ 租賃／買斷／分潤</span></div>
+   <div class="ecg" aria-hidden="true">
+    <svg viewBox="0 0 720 90" width="100%" height="72"><path d="M0 48 H120 L145 48 L162 18 L184 76 L205 48 H330 L355 48 L372 12 L396 80 L418 48 H560 L585 48 L602 22 L624 72 L645 48 H720" fill="none" stroke="#0e7c86" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   </div>
+  </div>
+  <figure class="heroImg" style="margin:0">
+   <img data-slot="IMG-001" src="images/IMG-001.webp" alt="在明亮舒適的養生空間躺著體驗舒心儀">
+   <div class="badge"><span class="pulseDot"></span>一次體驗<br><b>60 分鐘</b><br>躺著享受被動律動</div>
+  </figure>
+ </div>
+</section>
+
+<div class="wrap"><div class="stats">
+ <div class="stat reveal"><b><span data-count="3">3</span> 段</b><span>小腿・大腿・臀部依序充放氣</span></div>
+ <div class="stat reveal"><b><span data-count="60">60</span> 分鐘</b><span>一次完整的放鬆律動</span></div>
+ <div class="stat reveal"><b><span data-count="4800">4,800</span> 次</b><span>一小時約 4,800 次氣壓律動</span></div>
+ <div class="stat reveal"><b><span data-count="1">1</span> 張床</b><span>一張單人床的空間就能開始</span></div>
+</div></div>
+
+<div class="marquee" style="margin-top:70px"><div class="marqueeTrack" id="marquee"></div></div>
+
+<section id="why">
+ <div class="wrap">
+  <div class="secHead reveal"><div class="tag">WHY SHUXINYI</div><h2>你不是不想動，<br>是生活不給你時間動</h2><div class="underline"></div><p>久坐、久站、照顧家人、忙到沒空運動——身體最先說話的，常常是沉重、緊繃與睡不好。舒心儀把「動起來」變成一件躺著就能開始的事。</p></div>
+  <div class="grid3">
+   <article class="card reveal"><div class="icon">🪑</div><h3>久坐上班族</h3><p>一坐就是一整天，下班只想癱著。先躺 60 分鐘，讓下半身重新有律動感，再把精神找回來。</p></article>
+   <article class="card reveal"><div class="icon">🌿</div><h3>銀髮與行動不便</h3><p>不用烈日下跑步，不用擔心拿重物受傷。在舒服、安全的姿勢裡，規律享受被動運動。</p></article>
+   <article class="card reveal"><div class="icon">🌙</div><h3>想睡得更好的人</h3><p>官方介紹指出，長期規律使用有助於身體循環並提升睡眠品質。放鬆下來，夜晚也跟著安靜。</p></article>
+   <article class="card reveal"><div class="icon">💆</div><h3>腰痠背痛、肌肉緊繃</h3><p>氣囊包覆下肢反覆充放氣，像多位按摩師同步律動，幫助緩解疲勞與緊繃感受。</p></article>
+   <article class="card reveal"><div class="icon">✨</div><h3>愛美與體態管理</h3><p>把保養從臉延伸到全身循環。規律律動，成為日常保養裡最舒服的一段儀式。</p></article>
+   <article class="card reveal"><div class="icon">❤️</div><h3>孝順父母的心意</h3><p>最好的禮物不是再買一盒補品，而是陪爸媽躺下來，親自感受一次「身體被照顧」的舒服。</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="dark" id="how">
+ <div class="wrap">
+  <div class="secHead reveal"><div class="tag" style="color:#f2c66d">HOW IT WORKS</div><h2>三段律動，像一首<br>身體聽得懂的節奏</h2><div class="underline"></div><p>充氣式套袋由小腿、大腿到臀部依序充氣並同步放氣，依身體狀況調整頻率。點一點，看看每一段在做什麼。</p></div>
+  <div class="grid2">
+   <figure class="photo reveal" style="margin:0;background:#fff"><img data-slot="IMG-002" src="images/IMG-002.webp" alt="舒心儀三段氣囊包覆下肢的示意圖" style="aspect-ratio:4/4.4;object-fit:contain;background:#fff"><figcaption>小腿 → 大腿 → 臀部，依序律動</figcaption></figure>
+   <div>
+    <div class="steps" style="grid-template-columns:1fr;margin-top:0">
+     <button class="step active" data-step="0"><span class="num">1</span><h3>小腿先醒來</h3><p>第一段氣囊溫和包覆小腿，開始規律充放氣，喚醒久坐後沉沉的下肢。</p></button>
+     <button class="step" data-step="1"><span class="num">2</span><h3>大腿接力律動</h3><p>第二段接續推動，讓律動由下往上延續，像有人穩穩地幫你按摩整條腿。</p></button>
+     <button class="step" data-step="2"><span class="num">3</span><h3>臀部完成循環</h3><p>第三段包覆臀部同步放氣，完成一輪完整的被動運動節奏，全身慢慢放鬆。</p></button>
+    </div>
+    <div class="progressLine"><i id="stepBar"></i></div>
+    <p style="color:#d7efec;margin-top:22px">體驗時可以滑手機、聽音樂、聊天，也可以閉上眼睛睡一覺。很多人最喜歡的，就是那種「什麼都不用做，身體卻在動」的安心感。</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="who">
+ <div class="wrap">
+  <div class="secHead reveal"><div class="tag">FOR YOU</div><h2>先選你的身分，<br>我們把重點說給你聽</h2><div class="underline"></div></div>
+  <div class="identity" id="identityBtns"></div>
+  <article class="card identityCard reveal"><div class="icon" id="idIcon" style="margin:0 auto 18px">🌿</div><h3 id="idTitle"></h3><p id="idText"></p><a class="btn primary" href="#contact" style="margin-top:24px">預約我的體驗</a></article>
+  <div style="height:54px"></div>
+  <div class="daily reveal" id="dailyQuote"></div>
+  <div class="timeline">
+   <div class="tItem reveal"><div class="tDot">📞</div><article class="card"><h3>第一步：先聊聊你的身體</h3><p>電話或 LINE 說明你的狀況與期待，確認適合的體驗方式與地點。</p></article></div>
+   <div class="tItem reveal"><div class="tDot">🛏️</div><article class="card"><h3>第二步：躺下來 60 分鐘</h3><p>穿上氣囊套袋，調整到舒服的頻率。放鬆、聽音樂，或小睡片刻。</p></article></div>
+   <div class="tItem reveal"><div class="tDot">💬</div><article class="card"><h3>第三步：說說你的感受</h3><p>體驗後一起回顧身體的變化，再決定規律使用的節奏，或適合你的合作方式。</p></article></div>
+  </div>
+ </div>
+</section>
+
+<section id="witness" style="background:linear-gradient(180deg,#fff,#eef8f5)">
+ <div class="wrap">
+  <div class="secHead reveal"><div class="tag">WITNESS &amp; MEDIA</div><h2>不是我們說好，<br>是體驗過的人與媒體這樣說</h2><div class="underline"></div><p>從養生館、公益體驗、父親節活動到網紅實地體驗，舒心儀已經走進許多人的日常。</p></div>
+  <div class="carousel card reveal" style="margin-bottom:44px">
+   <div class="quote" id="quoteText"></div>
+   <div class="meta" id="quoteMeta"></div>
+   <div class="dots" id="quoteDots"></div>
+  </div>
+  <div class="filters" id="mediaFilters">
+   <button class="chip active" data-filter="all">全部</button><button class="chip" data-filter="media">媒體報導</button><button class="chip" data-filter="video">影音體驗</button><button class="chip" data-filter="public">公益活動</button>
+  </div>
+  <div class="grid3" id="mediaGrid">
+   <article class="card mediaCard reveal" data-cat="public"><img src="images/IMG-009.webp" alt="長者在明亮空間體驗舒心儀"><div class="mediaBody"><div class="meta">公益體驗</div><h3>65 歲以上長者免費體驗</h3><p>鄧老師養生館在高雄國軍英雄館舉辦 AI 養生公益體驗，邀請長者與行動不便者親自感受。</p><a class="linkBtn" href="https://www.peopo.org/news/836490" target="_blank" rel="noopener">看公民新聞 →</a></div></article>
+   <article class="card mediaCard reveal" data-cat="media"><img src="images/IMG-010.webp" alt="記者在養生空間體驗舒心儀"><div class="mediaBody"><div class="meta">媒體實測</div><h3>記者現場體驗：穩定節奏帶來放鬆</h3><p>媒體報導指出，不需主動出力，舒心儀穩定的節奏帶來全身放鬆與循環改善感受。</p><a class="linkBtn" href="https://www.coolbar.life/archives/239797" target="_blank" rel="noopener">看完整報導 →</a></div></article>
+   <article class="card mediaCard reveal" data-cat="video"><img src="images/IMG-005.webp" alt="舒心儀操作介面與頻率設定畫面"><div class="mediaBody"><div class="meta">影音體驗</div><h3>羅嵐實地體驗舒心儀</h3><p>人氣主播羅嵐走進鄧老師高雄國軍英雄館，親身體驗 AI 氣動按摩舒心儀。</p><a class="linkBtn" href="https://www.youtube.com/shorts/3CYqqHuLn4s" target="_blank" rel="noopener">看體驗影音 →</a></div></article>
+   <article class="card mediaCard reveal" data-cat="public"><img src="images/IMG-011.webp" alt="父親放鬆體驗舒心儀，女兒陪伴在旁"><div class="mediaBody"><div class="meta">父親節活動</div><h3>價值 2,000 元體驗免費回饋</h3><p>鄧老師養生事業連續推出父親節舒心儀免費體驗，讓爸爸們把健康帶回家。</p><a class="linkBtn" href="https://www.youtube.com/watch?v=m3RuhGw2CZA" target="_blank" rel="noopener">看活動影音 →</a></div></article>
+   <article class="card mediaCard reveal" data-cat="video"><img src="images/IMG-008.webp" alt="養生空間中的多台舒心儀"><div class="mediaBody"><div class="meta">愛用者心得</div><h3>AI 科技按摩儀愛用者分享</h3><p>鄧老師連鎖養生會館高雄五福旗艦總店，公開愛用者心得分享影音。</p><a class="linkBtn" href="https://www.youtube.com/watch?v=5HYjId1yW6Q" target="_blank" rel="noopener">看心得分享 →</a></div></article>
+   <article class="card mediaCard reveal" data-cat="media"><img src="images/IMG-012.webp" alt="現代化科技養生館中的舒心儀體驗區"><div class="mediaBody"><div class="meta">產業觀察</div><h3>科技按摩走進養生館</h3><p>從傳統手技到 AI 科技按摩，舒心儀成為養生館升級服務、照顧更多客人的新選擇。</p><a class="linkBtn" href="https://n.yam.com/Article/20240808766817" target="_blank" rel="noopener">看新聞報導 →</a></div></article>
+  </div>
+  <div style="height:44px"></div>
+  <div class="videoFacade reveal" id="videoFacade" role="button" tabindex="0" aria-label="播放舒心儀愛用者心得影片">
+   <img src="https://i.ytimg.com/vi/5HYjId1yW6Q/hqdefault.jpg" alt="舒心儀愛用者心得分享影片縮圖">
+   <div class="play"><div><b>▶</b><p style="font-weight:900;font-size:26px;text-shadow:0 3px 14px rgba(0,0,0,.6)">點我看愛用者心得分享</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="business">
+ <div class="wrap">
+  <div class="secHead reveal"><div class="tag">BUSINESS ALLIANCE</div><h2>百工百業都適合的秘密：<br>不用賣它，用它拉抬你的本業</h2><div class="underline"></div><p>陳慧真最常說的一句話：「我的東西是拿來送的。」客人買你的本業，你送他一次高價值體驗——同樣花錢，客人當然選送得更有感的那一家。</p></div>
+  <figure class="photo reveal" style="margin:0 0 44px"><img data-slot="IMG-006" src="images/IMG-006.webp" alt="美業、健身、餐飲與照護夥伴一起站在舒心儀體驗空間" style="aspect-ratio:21/9"><figcaption>美業・健身・保健・餐飲・照護・社團——誰的客人需要健康，誰就適合</figcaption></figure>
+  <div class="tabs" id="industryTabs"></div>
+  <div id="industryPanels"></div>
+  <div style="height:50px"></div>
+  <div class="calc">
+   <article class="card reveal">
+    <h3>🧮 算算你的「送禮槓桿」</h3>
+    <p>拖動滑桿，看看當你把舒心儀體驗當成贈品，你的本業能多有吸引力。</p>
+    <label for="customers">每月客人數：<span id="customersVal">100</span> 人</label>
+    <input type="range" id="customers" min="20" max="1000" step="10" value="100">
+    <label for="ticket">每位客人平均消費：NT$ <span id="ticketVal">2,000</span></label>
+    <input type="range" id="ticket" min="500" max="40000" step="500" value="2000">
+    <label for="gift">你想送的體驗次數：<span id="giftVal">1</span> 次</label>
+    <input type="range" id="gift" min="1" max="30" step="1" value="1">
+    <p class="note">以公開活動常見的單次體驗價值 NT$2,000 估算贈品感知價值，實際合作條件依雙方合約為準。</p>
+   </article>
+   <div class="result reveal">
+    <p style="margin:0;font-weight:900">客人感受到的贈品總價值</p>
+    <b id="calcResult">NT$ 200,000</b>
+    <p id="calcText">每月 100 位客人，每人多拿到 NT$2,000 的體驗價值。</p>
+    <a class="btn gold" href="#contact">我想這樣搭我的本業</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="dark" id="village">
+ <div class="wrap grid2">
+  <div class="reveal">
+   <div class="tag" style="color:#f2c66d;font-weight:900;letter-spacing:.18em">Yanshui Wellness Village</div>
+   <h2>台南鹽水養生村<br>住下來，慢慢變健康</h2>
+   <p style="color:#d7efec">陳慧真在台南鹽水備下 30 間房的養生村空間。兩天一夜，不用匆匆趕路：白天體驗舒心儀、聊天交流，晚上好好睡一覺。對團隊參訪、家族孝親、社團活動來說，留下來，才有真正的交流與信任。</p>
+   <div class="trust"><span>🏡 30 間房</span><span>🌙 兩天一夜</span><span>🤝 團隊參訪</span><span>❤️ 孝親之旅</span></div>
+   <div style="height:26px"></div>
+   <a class="btn gold" href="#contact">詢問養生村參訪</a>
+  </div>
+  <figure class="photo reveal" style="margin:0"><img data-slot="IMG-007" src="images/IMG-007.webp" alt="台南鹽水養生村黃昏時分的溫暖景象"><figcaption>鹽水養生村・把健康變成一趟旅行</figcaption></figure>
+ </div>
+</section>
+
+<section id="plans">
+ <div class="wrap">
+  <div class="secHead reveal"><div class="tag">COOPERATION</div><h2>三種開始方式，<br>總有一種適合你</h2><div class="underline"></div><p>源頭廠商直接配合，不用繞經銷商。想先試水溫、想長期經營，或想跟團隊一起分擔，都可以談。</p></div>
+  <div class="priceGrid">
+   <article class="card reveal"><div class="icon">🌱</div><h3>先體驗・先參訪</h3><p class="price">親自躺一次</p><p>到台中據點或合作場域體驗 60 分鐘，感受過再決定。也可以組 5 人左右的小團來參訪交流。</p><a class="linkBtn" href="#contact">預約體驗 →</a></article>
+   <article class="card pop reveal"><div class="ribbon">最受歡迎</div><div class="icon">🤝</div><h3>租賃・分潤合作</h3><p class="price">月租 NT$50,000</p><p>設備進駐你的場域，搭配本業做贈品或課程。也可以談分潤拆帳，或 5 人團隊一人 NT$10,000 共同承租。</p><a class="linkBtn" href="#contact">談合作方式 →</a></article>
+   <article class="card reveal"><div class="icon">🏠</div><h3>買斷・長期擁有</h3><p class="price">末端價 NT$800,000</p><p>適合養生館、照護機構與重視家人健康的家庭。放在家裡或店裡，天天都能用。</p><a class="linkBtn" href="#contact">詢問買斷細節 →</a></article>
+  </div>
+  <p class="note" style="text-align:center;margin-top:28px">以上為陳慧真於合作對談中分享的條件，實際方案、贈送堂數與合約內容，依雙方確認為準。</p>
+ </div>
+</section>
+
+<section id="faq" style="background:linear-gradient(180deg,#eef8f5,#fff)">
+ <div class="wrap">
+  <div class="secHead reveal"><div class="tag">FAQ</div><h2>你心裡的問題，<br>我們先回答</h2><div class="underline"></div></div>
+  <div class="faq">
+   <details class="reveal"><summary>體驗一次要多久？會不會痛？</summary><p>一次約 60 分鐘。氣囊是溫和包覆、規律充放氣，多數人形容像被穩穩按摩，還可以滑手機、聽音樂或小睡。頻率與力道可依個人感受調整。</p></details>
+   <details class="reveal"><summary>誰適合體驗舒心儀？</summary><p>久坐上班族、銀髮族、行動不便者、想放鬆舒壓與重視日常保養的人都很適合。它是健康促進與生活保健用途，不取代運動與醫療行為；有特殊健康狀況者，建議先諮詢醫師。</p></details>
+   <details class="reveal"><summary>我有自己的店，可以怎麼合作？</summary><p>最受歡迎的方式是「買本業、送體驗」：客人消費你的產品或服務，你贈送舒心儀體驗次數，讓你的方案立刻比同業更有吸引力。也可以把設備放在店裡做課程、搭贈或會員福利。</p></details>
+   <details class="reveal"><summary>沒有預算買設備怎麼辦？</summary><p>可以談月租、分潤拆帳，或由團隊共同承租分擔。源頭廠商直接配合，條件彈性，重點是你有場域、有客人、想把本業做大。</p></details>
+   <details class="reveal"><summary>設備需要多大的空間？</summary><p>大約一張單人床的空間即可。設備本體約 69×46×86 公分、重約 100 公斤，使用 110V 電源，適合養生館、美容店、診所、照護機構與住家。</p></details>
+   <details class="reveal"><summary>怎麼預約體驗或參訪？</summary><p>直接打電話或加 LINE：0980-334-199（陳慧真）。台中據點在中清路一段 100 號，也可以詢問全省合作場域與台南鹽水養生村參訪。</p></details>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap grid2">
+  <div class="reveal">
+   <div class="tag" style="color:#b7791f;font-weight:900;letter-spacing:.18em">START NOW</div>
+   <h2>人生，要給自己<br>一個機會</h2>
+   <p style="color:#4a6b6b">「不給自己機會，就叫沒機會。」先躺一次，身體會告訴你答案。留下資料，我們會盡快與你聯絡；也可以直接打電話或加 LINE。</p>
+   <div class="card" style="margin-top:26px">
+    <h3>📞 陳慧真｜源頭廠商</h3>
+    <p>電話／LINE：<a href="tel:0980334199" style="font-weight:900;color:#0b5f68">0980-334-199</a><br>台中據點：台中市北區中清路一段 100 號<br>服務範圍：全省各縣市皆提供服務<br>官方網站：<a href="https://www.shuxinyi-massage.com/paper/other_page.php?id=15276" target="_blank" rel="noopener" style="font-weight:900;color:#0b5f68">舒心儀服務項目</a></p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px">
+     <a class="btn primary" href="tel:0980334199">直接打電話</a>
+     <button class="btn ghost" id="copyBtn" type="button">複製聯絡方式</button>
+     <button class="btn gold" id="shareBtn" type="button">分享給朋友</button>
+    </div>
+   </div>
+  </div>
+  <form class="card reveal" data-works-form="shuxinyi" id="leadForm" novalidate>
+   <h3 style="font-size:34px">預約體驗／合作諮詢</h3>
+   <p style="color:#4a6b6b">填好送出，我們會主動聯絡你。</p>
+   <div class="formGrid">
+    <div><label for="fName">姓名 *</label><input id="fName" name="name" type="text" required placeholder="請輸入姓名"></div>
+    <div><label for="fPhone">手機 *</label><input id="fPhone" name="phone" type="tel" required placeholder="09xx-xxx-xxx"></div>
+    <div class="full"><label for="fItem">我想了解</label>
+     <select id="fItem" name="item"><option>預約親自體驗</option><option>百工百業合作（租賃／分潤）</option><option>買斷設備</option><option>台南鹽水養生村參訪</option><option>團隊參訪交流</option></select></div>
+    <div class="full"><label for="fMsg">備註</label><textarea id="fMsg" name="message" rows="4" placeholder="例如：我是美容店老闆，想了解怎麼搭配本業"></textarea></div>
+   </div>
+   <button class="btn primary breath" type="submit" style="width:100%;margin-top:26px">送出，我想開始 →</button>
+   <p class="note" id="formMsg" role="status"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 55 Q 180 10 360 55 T 720 55 T 1080 55 T 1440 55 V90 H0 Z" fill="#052f35"><animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0 55 Q 180 10 360 55 T 720 55 T 1080 55 T 1440 55 V90 H0 Z;M0 45 Q 180 80 360 45 T 720 45 T 1080 45 T 1440 45 V90 H0 Z;M0 55 Q 180 10 360 55 T 720 55 T 1080 55 T 1440 55 V90 H0 Z"/></path></svg>
+<footer>
+ <div class="wrap">
+  <p style="font-family:'Noto Serif TC',serif;font-size:34px;color:#fff;margin:0 0 14px">舒心儀・躺著，讓循環動起來</p>
+  <p>舒心儀為氣動按摩循環保健設備，屬健康促進與生活保健用途，不取代醫療診斷與治療。有心血管疾病、懷孕、皮膚傷口或其他特殊健康狀況者，使用前請先諮詢醫師。</p>
+  <p>本網頁由 MUSE AI 製作</p>
+  <p>出品人 <a href="https://www.bymyway.com/" target="_blank" rel="noopener">大樹教練</a></p>
+  <p>友善連結 <a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">榮樹下</a></p>
+  <p>顧問師天團・人才軍火庫 <a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">人才軍火庫</a></p>
+ </div>
+</footer>
+
+<button id="toTop" aria-label="回到最上面">↑</button>
+<div id="toast" role="status"></div>
+<div id="lightbox"><button id="lbClose" aria-label="關閉">✕</button><img id="lbImg" alt="放大檢視圖片"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2600)};
+// header / progress / toTop / dots
+addEventListener('scroll',()=>{
+ const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+ $('#progress').style.width=(h?y/h*100:0)+'%';
+ $('#header').classList.toggle('shrink',y>40);
+ $('#toTop').classList.toggle('show',y>600);
+ let cur='top';['why','how','witness','business','contact'].forEach(id=>{const e=document.getElementById(id);if(e&&e.getBoundingClientRect().top<innerHeight*.45)cur=id});
+ $$('#dotsNav a').forEach(a=>a.classList.toggle('active',a.dataset.dot===cur));
+},{passive:true});
+$('#toTop').onclick=()=>scrollTo({top:0,behavior:'smooth'});
+$('#brandTop').addEventListener('click',e=>{e.preventDefault();scrollTo({top:0,behavior:'smooth'});setTimeout(()=>{if(scrollY>2)scrollTo({top:0,behavior:'instant'})},700)});
+$('#burger').onclick=()=>$('#menu').classList.toggle('open');
+$$('#menu a').forEach(a=>a.onclick=()=>$('#menu').classList.remove('open'));
+// reveal + counters
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.reveal').forEach(e=>io.observe(e));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{
+ if(!e.isIntersecting)return;cio.unobserve(e.target);
+ const end=+e.target.dataset.count,t0=performance.now();
+ const tick=t=>{const p=Math.min(1,(t-t0)/1400),v=Math.round(end*(1-Math.pow(1-p,3)));e.target.textContent=v.toLocaleString('zh-TW');if(p<1)requestAnimationFrame(tick);else e.target.textContent=end.toLocaleString('zh-TW')};
+ requestAnimationFrame(tick);
+}),{threshold:.5});
+$$('[data-count]').forEach(e=>cio.observe(e));
+// rotating words
+const words=['久坐的你','忙碌的你','孝順的你','想睡好的你','想變健康的你'];let wi=0;
+setInterval(()=>{wi=(wi+1)%words.length;$('#rotator').textContent=words[wi]},2200);
+// marquee
+const items=['躺著就能動','三段氣動律動','60 分鐘完整體驗','百工百業百搭','買本業・送體驗','租賃・買斷・分潤','台南鹽水養生村','全省服務'];
+$('#marquee').innerHTML=[...items,...items].map(x=>`<span>✦ ${x}</span>`).join('');
+// particles
+(()=>{const c=$('#particles'),x=c.getContext('2d');let W,H,ps=[];
+ const resize=()=>{W=c.width=c.offsetWidth;H=c.height=c.offsetHeight;ps=Array.from({length:innerWidth<700?36:80},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.6+.8,s:Math.random()*.45+.12,o:Math.random()*.55+.2}))};
+ resize();addEventListener('resize',resize);
+ (function draw(){x.clearRect(0,0,W,H);ps.forEach(p=>{p.y-=p.s;if(p.y<-6){p.y=H+6;p.x=Math.random()*W}x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(14,124,134,${p.o})`;x.fill()});requestAnimationFrame(draw)})();
+})();
+// card glow follow
+$$('.card').forEach(card=>card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect();card.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');card.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%')}));
+// steps auto cycle
+let step=0,stepTimer;
+const setStep=i=>{step=i;$$('.step').forEach((s,j)=>s.classList.toggle('active',i===j));$('#stepBar').style.width=((i+1)/3*100)+'%'};
+const autoStep=()=>{clearInterval(stepTimer);stepTimer=setInterval(()=>setStep((step+1)%3),3200)};
+$$('.step').forEach(s=>s.onclick=()=>{setStep(+s.dataset.step);autoStep()});autoStep();
+// identity selector
+const identities=[
+ ['🪑','上班族','久坐一整天，身體沉沉的','下班後躺 60 分鐘，讓下半身重新律動。放鬆緊繃、找回精神，明天上班更有力。'],
+ ['🌿','銀髮長輩','不用跑跳，也能規律活動','在舒服安全的姿勢裡享受被動運動，是長輩日常保健最溫和的開始。'],
+ ['❤️','孝順子女','把健康送給爸媽','陪爸媽一起體驗，親眼看他們放鬆的表情。這份心意，比任何禮盒都更貼心。'],
+ ['💆','美業老闆','讓客人為了贈品選你','客人來做美髮、美容，你送一次舒心儀體驗。同樣價格，客人當然選送得更有感的你。'],
+ ['🏋️','健身教練','補上學員沒運動的日子','學員沒空來上課的日子，用被動律動維持活動習慣，讓課程價值更完整。'],
+ ['🤝','社團領袖','入會禮物升級了','把體驗堂數變成入會福利，讓新會員一加入就感受到誠意，招募自然更有力。']
+];
+$('#identityBtns').innerHTML=identities.map((d,i)=>`<button class="chip${i===0?' active':''}" data-id="${i}">${d[0]} ${d[1]}</button>`).join('');
+const setId=i=>{const d=identities[i];$('#idIcon').textContent=d[0];$('#idTitle').textContent=d[2];$('#idText').textContent=d[3];$$('#identityBtns .chip').forEach((b,j)=>b.classList.toggle('active',i===j))};
+$$('#identityBtns .chip').forEach(b=>b.onclick=()=>setId(+b.dataset.id));setId(0);
+// daily quote
+const quotes=['「世間沒有長生之藥，只有養生之道。」','「不給自己機會，就叫沒機會。」','「健康才是最穩的投資。」','「我們要共同賺市場的錢，不賺彼此的錢。」','「先躺一次，身體會告訴你答案。」'];
+$('#dailyQuote').textContent='今日一句：'+quotes[Math.floor(Date.now()/86400000)%quotes.length];
+// testimonial carousel
+const witness=[
+ ['「不需主動出力，穩定的節奏帶來全身放鬆與循環改善感受。」','— 媒體現場體驗報導'],
+ ['「世間沒有長生之藥，只有養生之道。沒時間運動，就讓舒心儀幫您運動。」','— 鄧老師養生事業創辦人 王順泰'],
+ ['「買 36,000 元保健品，送 30 堂舒心儀課程，一場說明會收了 10 單。」','— 陳慧真分享的合作案例'],
+ ['「燙個頭髮 4,000 元，送一次價值 4,000 元的體驗，客人當然選你。」','— 陳慧真分享的美業合作模式'],
+ ['「健康才是最穩的投資。」','— 鄧老師養生館體驗活動']
+];
+let qi=0,qTimer;
+$('#quoteDots').innerHTML=witness.map((_,i)=>`<button data-q="${i}" aria-label="第 ${i+1} 則見證"></button>`).join('');
+const setQ=i=>{qi=i;$('#quoteText').textContent=witness[i][0];$('#quoteMeta').textContent=witness[i][1];$$('#quoteDots button').forEach((b,j)=>b.classList.toggle('active',i===j))};
+const autoQ=()=>{clearInterval(qTimer);qTimer=setInterval(()=>setQ((qi+1)%witness.length),4600)};
+$$('#quoteDots button').forEach(b=>b.onclick=()=>{setQ(+b.dataset.q);autoQ()});setQ(0);autoQ();
+// media filter
+$$('#mediaFilters .chip').forEach(b=>b.onclick=()=>{
+ $$('#mediaFilters .chip').forEach(x=>x.classList.toggle('active',x===b));
+ $$('#mediaGrid .mediaCard').forEach(c=>c.style.display=(b.dataset.filter==='all'||c.dataset.cat===b.dataset.filter)?'':'none');
+});
+// video facade
+const loadVideo=()=>{$('#videoFacade').innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/5HYjId1yW6Q?autoplay=1" title="舒心儀愛用者心得分享" allow="autoplay; encrypted-media" allowfullscreen></iframe>'};
+$('#videoFacade').onclick=loadVideo;
+$('#videoFacade').onkeydown=e=>{if(e.key==='Enter'||e.key===' ')loadVideo()};
+// industry tabs
+const industries=[
+ ['💊','保健食品','買產品，送課程','36,000 元保健方案送 30 堂體驗，客人覺得買到產品又賺到課程，成交自然更容易。'],
+ ['💇','美髮美容','做造型，送放鬆','燙髮、護膚、美甲的同時，送一次舒心儀體驗，讓你的店成為客人最想回來的那一家。'],
+ ['👐','按摩推拿','科技＋手技雙軌','先用舒心儀律動 60 分鐘，再由師傅重點加強，服務升級、師傅負擔也減輕。'],
+ ['🏥','診所照護','候診與照護的新選擇','為長輩與照護對象提供溫和的被動活動選項，讓場域服務更完整、更有溫度。'],
+ ['🎓','社團協會','入會福利有感升級','把體驗堂數做成入會禮，招募新會員時，一句話就說清楚價值。'],
+ ['🏡','民宿養生村','住下來，慢慢變健康','兩天一夜的停留加上舒心儀體驗，讓旅程不只是休息，而是真正的身心修復。']
+];
+$('#industryTabs').innerHTML=industries.map((d,i)=>`<button class="chip${i===0?' active':''}" data-tab="${i}">${d[0]} ${d[1]}</button>`).join('');
+$('#industryPanels').innerHTML=industries.map((d,i)=>`<article class="card tabPanel${i===0?' active':''}"><div class="icon">${d[0]}</div><h3>${d[2]}</h3><p>${d[3]}</p></article>`).join('');
+$$('#industryTabs .chip').forEach(b=>b.onclick=()=>{
+ $$('#industryTabs .chip').forEach(x=>x.classList.toggle('active',x===b));
+ $$('#industryPanels .tabPanel').forEach((p,j)=>p.classList.toggle('active',j===+b.dataset.tab));
+});
+// calculator
+const calc=()=>{
+ const c=+$('#customers').value,t=+$('#ticket').value,g=+$('#gift').value;
+ $('#customersVal').textContent=c.toLocaleString('zh-TW');
+ $('#ticketVal').textContent=t.toLocaleString('zh-TW');
+ $('#giftVal').textContent=g;
+ const total=c*g*2000;
+ $('#calcResult').textContent='NT$ '+total.toLocaleString('zh-TW');
+ $('#calcText').textContent=`每月 ${c.toLocaleString('zh-TW')} 位客人，每人消費 NT$${t.toLocaleString('zh-TW')}，再多拿到 NT$${(g*2000).toLocaleString('zh-TW')} 的體驗價值。`;
+};
+['customers','ticket','gift'].forEach(id=>$('#'+id).addEventListener('input',calc));calc();
+// lightbox
+$$('.gallery figure img').forEach(img=>img.onclick=()=>{$('#lbImg').src=img.src;$('#lightbox').classList.add('open')});
+$('#lbClose').onclick=()=>$('#lightbox').classList.remove('open');
+$('#lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('open')};
+addEventListener('keydown',e=>{if(e.key==='Escape')$('#lightbox').classList.remove('open')});
+// copy / share
+$('#copyBtn').onclick=async()=>{try{await navigator.clipboard.writeText('舒心儀 陳慧真 電話/LINE：0980-334-199');toast('聯絡方式已複製')}catch{toast('電話：0980-334-199')}};
+$('#shareBtn').onclick=async()=>{
+ const data={title:'舒心儀｜躺著，讓循環動起來',text:'不用跑、不用跳，躺下來 60 分鐘，讓循環動起來。',url:location.href};
+ try{if(navigator.share)await navigator.share(data);else{await navigator.clipboard.writeText(location.href);toast('連結已複製，快分享給朋友')}}catch{}
+};
+// form validation (works-form 接線由上架系統處理，這裡只做前端檢查與提示)
+$('#leadForm').addEventListener('submit',e=>{
+ const name=$('#fName').value.trim(),phone=$('#fPhone').value.trim();
+ if(!name||phone.replace(/\D/g,'').length<9){e.preventDefault();$('#formMsg').textContent='請填好姓名與正確的手機號碼，我們才聯絡得到你喔。';toast('資料還沒填完整');return}
+ $('#formMsg').textContent='送出中，請稍候…';
+});
+</script>
+<script src="/static/works-form.js" defer></script>
+<script>
+(function () {
+  var PAT = /(?:全球|全台|全國|亞洲|亞太)?第\s?\d+\s?(?:名|屆|期|位|次|梯)|(?:\d+\s?(?:金|銀|銅|佳作|優選|入選)\s?){2,}|\d[\d,.]*\s?(?:年代|年|月|日|位|名|家|張|間|屆|號|歲|萬|億|元|分鐘|小時|天|週|%|％|公里|公尺|個|項|場|次|人|件|本|部|座|所|期|堂|梯|席|樓|段|巷|弄)|[（(][^（）()]{1,12}[）)]|《[^《》]{1,16}》|「[^「」]{1,10}」|[A-Za-z][A-Za-z0-9.&'’\-]*(?:\s[A-Za-z0-9][A-Za-z0-9.&'’\-]*){0,3}/g;
+  var SKIP = 'script,style,noscript,textarea,input,select,code,pre,.nw,[data-no-nw]';
+  function wrapText(node) {
+    var t = node.nodeValue; PAT.lastIndex = 0; if (!PAT.test(t)) return; PAT.lastIndex = 0;
+    var f = document.createDocumentFragment(), last = 0, m;
+    while ((m = PAT.exec(t))) {
+      if (m[0].length < 2) continue;
+      f.appendChild(document.createTextNode(t.slice(last, m.index)));
+      var s = document.createElement('span'); s.className = 'nw'; s.textContent = m[0]; f.appendChild(s);
+      last = m.index + m[0].length;
+    }
+    f.appendChild(document.createTextNode(t.slice(last)));
+    node.parentNode.replaceChild(f, node);
+  }
+  var root = document.querySelector('main') || document.body, list = [], w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), n;
+  while ((n = w.nextNode())) if (n.nodeValue.trim() && !n.parentElement.closest(SKIP)) list.push(n);
+  list.forEach(wrapText);
+  root.querySelectorAll('p,li,h1,h2,h3,h4,figcaption,dd,blockquote').forEach(function (el) {
+    if (el.closest(SKIP) || el.textContent.trim().length < 10) return;
+    var tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), lastNode = null, x;
+    while ((x = tw.nextNode())) if (x.nodeValue.trim() && !x.parentElement.closest('.nw')) lastNode = x;
+    if (!lastNode) return;
+    var v = lastNode.nodeValue.replace(/\s+$/, ''), k = /[，。、；：！？」』）]$/.test(v) ? 5 : 4;
+    if (v.length <= k) return;
+    var s = document.createElement('span'); s.className = 'nw'; s.textContent = v.slice(-k);
+    lastNode.nodeValue = v.slice(0, -k); lastNode.parentNode.insertBefore(s, lastNode.nextSibling);
+  });
+})();
+</script>
+</body>
+</html>
